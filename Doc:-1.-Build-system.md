@@ -29,7 +29,7 @@ w4linux has [make](https://en.wikipedia.org/wiki/Make_(software)) based building
 
 **WrmOS part of configuration**
 
-w4linux looks like usual WrmOS application. Therefore its configuration is usual [configuration]() of WrmOS project.
+w4linux looks like usual WrmOS application. Therefore its configuration is usual [configuration](https://github.com/sergey-worm/w4linux/wiki/Doc:-2.-Configuration) of WrmOS project.
 
 Project parameters include:
 
