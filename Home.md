@@ -53,8 +53,8 @@ Other properties are listed the table below.
 
 w4linux documentation consists from next clauses:
 
-1. [Build system](https://wrmlab.org/projects/w4linux/docs/buildsystem)
-1. [Configuration](https://wrmlab.org/projects/w4linux/docs/configuration)
+1. [Build system](/sergey-worm/w4linux/wiki/Doc:-1.-Build-system)
+1. [Configuration](/sergey-worm/w4linux/wiki/Doc:-2.-Configuration)
 
 ## 4. Downloads
 
@@ -62,11 +62,11 @@ w4linux sources can by downloaded from github.
 
     git clone https://github.com/wrmlab/w4linux.git
 
-Also may be used [zip archive](https://github.com/wrmlab/w4linux/archive/master.zip).
+Also may be used [zip archive](/wrmlab/w4linux/archive/master.zip).
 
 ## 5. Licensing
 
-w4linux project is distributed under the [MIT license](https://github.com/wrmlab/w4linux/blob/master/LICENSE).
+w4linux project is distributed under the [MIT license](/wrmlab/w4linux/blob/master/LICENSE).
 
 > A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code. 
 
@@ -75,4 +75,10 @@ Be careful with third party licenses - Linux, Buildroot, Busybox and others. For
 ## 6. Articles
 
 1. [How to get toolchain](https://wrmlab.org/articles/toolchain)
-1. [Running w4linux](https://wrmlab.org/articles/running_w4linux)
+1. [Running w4linux](/sergey-worm/w4linux/wiki/Article:--Running-w4linux)
+
+
+## 7. Contacts
+
+* Sergey Worm sergey.worm@gmail.com
+* [wrmlab.org](https://wrmlab.org)
