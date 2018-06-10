@@ -24,7 +24,7 @@ or download [zip archive](https://github.com/wrmlab/w4linux/archive/master.zip).
 
 ### Step 1.4. Build w4linux project
 
-Run building w4linux project for architecture SPARC and platform LEON3 (it may take a few minutes):
+Run building of w4linux project for architecture SPARC and platform LEON3 (it may take a few minutes):
 
     cd w4linux
     make build P=cfg/prj/linux-qemu-leon3.prj W=../wrmos B=../build/linux-qemu-leon3 -j
