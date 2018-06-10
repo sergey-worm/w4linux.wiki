@@ -4,7 +4,7 @@
 
 ### Step 1.1. Get cross-platform toolchain
 
-See the article [How to get toolchain for detail](https://wrmlab.org/articles/toolchain).
+See the article [How to get toolchain](https://wrmlab.org/articles/toolchain) for detail.
 
 ### Step 1.2. Get WrmOS sources
 
