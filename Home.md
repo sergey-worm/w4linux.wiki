@@ -58,7 +58,7 @@ w4linux documentation consists from next clauses:
 
 ## 4. Downloads
 
-w4linux sources can by downloaded from github.
+w4linux sources can be downloaded from github.
 
     git clone https://github.com/wrmlab/w4linux.git
 
