@@ -1,4 +1,4 @@
-[w4linux](https://wrmlab.org/projects/w4linux) is external WrmOS project that contains paravirtualized Linux kernel and busybox userspace environment. It allows combine real-time part of project (for example Machine Control) and wealth of software that provides Linux (for example drivers, web services, communications). This article describe how to build and run w4linux project.
+[w4linux](https://wrmlab.org/projects/w4linux) is external WrmOS project that contains paravirtualized Linux kernel and busybox userspace environment. It allows to combine real-time part of project (for example Machine Control) and wealth of software that provides Linux (for example drivers, web services, communications). This article describe how to build and run w4linux project.
 
 ## 1. w4linux example
 
