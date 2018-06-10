@@ -2,7 +2,7 @@
 
 [w4linux](https://wrmlab.org/projects/w4linux) is paravirtualized Linux kernel working on top of [WrmOS](https://wrmlab.org/projects/wrmos). WrmOS works as hypervizor. Building of Linux kernel and userspace environment based on buildroot project.
 
-w4linux looks like usual WrmOS application. Interesting feature is several address spaces (tasks) inside this application. It needs to allows linux applications are executed in separate address space.
+w4linux looks like usual WrmOS application. Interesting feature is several address spaces (tasks) inside this application. It needs to allow Linux applications are executed in separate address space.
 
 w4linux project consists from next components:
 
@@ -70,7 +70,7 @@ w4linux project is distributed under the [MIT license](/wrmlab/w4linux/blob/mast
 
 > A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code. 
 
-Be careful with third party licenses - Linux, Buildroot, Busybox and others. For distribution w4linux under other licensing please write a message in [contact form](https://wrmlab.org/contact).
+Be careful with third party licenses — Linux, Buildroot, Busybox and others. For distribution w4linux under other licensing please write a message in [contact form](https://wrmlab.org/contact).
 
 ## 6. Articles
 
