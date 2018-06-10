@@ -1,18 +1,18 @@
 ## 1. Overview
 
-[w4linux](https://wrmlab.org/projects/w4linux) is paravirtualized Linux kernel working on top of [WrmOS](https://wrmlab.org/projects/wrmos). WrmOS works as hypervizor. Building of Linux kernel and userspace environment based on buildroot project.
+[w4linux](https://wrmlab.org/projects/w4linux) is paravirtualized Linux kernel working on top of [WrmOS](https://wrmlab.org/projects/wrmos). WrmOS works as hypervizor. Building of Linux kernel and userspace environment based on [buildroot](https://buildroot.org) project.
 
 w4linux looks like usual WrmOS application. Interesting feature is several address spaces (tasks) inside this application. It needs to allow Linux applications are executed in separate address space.
 
 w4linux project consists from next components:
 
-* **Build System** — Make based building system for WrmOS part of project and buildroot based building system for Linux part of project.
+* **Build System** — [Make](https://en.wikipedia.org/wiki/Make_(software)) based building system for WrmOS part of project and buildroot based building system for Linux part of project.
 * **WrmOS** — WrmOS kernel and system applications (Sigma0 and Alpha).
 * **WrmOS services** — Uart: UART driver as wrmos application.
 Console: console multiplexer, catch output from applications and send to Uart driver.
 * **Init RAM FS** — Initial RAM File System. It is built by buildroot and link with Linux kernel together.
 * **Linux kernel** — Paravirtualized linux kernel. It is built by buildroot and contains Init RAM FS inside yourself. Only linux kernel have been paravirtualized.
-* **Linux application** — Native linux application. They are built by buildroot (busybox).
+* **Linux application** — Native linux application. They are built by [buildroot](https://buildroot.org/) ([busybox](https://en.wikipedia.org/wiki/BusyBox)).
 
 Software components are imaging in following scheme:
 
