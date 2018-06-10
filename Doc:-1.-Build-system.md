@@ -40,7 +40,7 @@ Project parameters include:
 * applications list;
 * Alpha run-time configuration.
 
-See [WrmOS configuration](https://wrmlab.org/project/wrmos/docs/configuration) clause for detail.
+See [WrmOS configuration](https://wrmlab.org/projects/wrmos/docs/configuration) clause for detail.
 
 **Linux part configuration**
 
