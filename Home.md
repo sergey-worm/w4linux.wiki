@@ -77,7 +77,6 @@ Be careful with third party licenses - Linux, Buildroot, Busybox and others. For
 1. [How to get toolchain](https://wrmlab.org/articles/toolchain)
 1. [Running w4linux](/sergey-worm/w4linux/wiki/Article:--Running-w4linux)
 
-
 ## 7. Contacts
 
 * Sergey Worm sergey.worm@gmail.com
