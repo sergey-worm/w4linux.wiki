@@ -8,8 +8,8 @@ w4linux project consists from next components:
 
 * **Build System** — Make based building system for WrmOS part of project and buildroot based building system for Linux part of project.
 * **WrmOS** — WrmOS kernel and system applications (Sigma0 and Alpha).
-* **WrmOS services** — Uart — UART driver as wrmos application.
-Console — console multiplexer, catch output from applications and send to Uart driver.
+* **WrmOS services** — Uart: UART driver as wrmos application.
+Console: console multiplexer, catch output from applications and send to Uart driver.
 * **Init RAM FS** — Initial RAM File System. It is built by buildroot and link with Linux kernel together.
 * **Linux kernel** — Paravirtualized linux kernel. It is built by buildroot and contains Init RAM FS inside yourself. Only linux kernel have been paravirtualized.
 * **Linux application** — Native linux application. They are built by buildroot (busybox).
